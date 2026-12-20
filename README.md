@@ -3,8 +3,6 @@
 [![AAAI 2027](https://img.shields.io/badge/AAAI-2027-blue)](https://aaai.org/conference/aaai/aaai-27/)
 [![Paper](https://img.shields.io/badge/Paper-arXiv-red)](https://arxiv.org/abs/2612.16976)
 
-Xinheng Lyu, Wenting Chen, Junjie Zhou, Meidan Ding, Le Lu, Sen Yang, Xiangjian He, Linlin Shen
-
 **OmniPathBench** is a comprehensive multimodal pathology benchmark comprising 5,662 images and 8,386 open- and closed-ended image-grounded questions. It covers 11 pathology modalities organized into four visual-evidence groups and 15 tasks spanning Perception, Diagnosis, and Clinical Decision Support.
 
 🎉 **Accepted at AAAI 2027**
